@@ -33,6 +33,10 @@ VR CONTROLS
   **Hold L3 + B: cut-scene shots from the game camera Off -> Always -> WithDialogue (a message shows which).
         Blur: the game turns its blur effects back on in some places, so switching them off in its volumes did
         not hold.** this helps when view need to change in cut scene and inspecting 
+Issues
+-
+* some graphic issues
+* 
 
 Disable: to disable Mod rename winhttp.dll to winhttp.dll.bak
 
